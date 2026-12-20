@@ -5,7 +5,7 @@ public class Task1 {
 		Scanner scanner = new Scanner(System.in);
 
 		String str = scanner.nextLine();
-		System.out.println(isPalindrome(str));
+		System.out.println(isPalindrome(str) ? "YES" : "NO");
 	}
 
 	public static boolean isPalindrome(String str) {
@@ -14,7 +14,7 @@ public class Task1 {
 
 		while (left < right) {
 			if (str.charAt(left) != str.charAt(right)) {
-				return check(str,left+1,right) || check(str,left,right--);
+				return check(str,left+1,right) || check(str,left,right - 1);
 			}
 
 			left++;
