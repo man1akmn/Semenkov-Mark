@@ -1,7 +1,5 @@
-package PACKAGE_NAME;
-
-public class PaidOrderCancelationException extends RuntimeException {
-  public PaidOrderCancelationException(String message) {
-    super(message);
-  }
+public class PaidOrderCancelationException extends Exception {
+    public PaidOrderCancelationException(String message) {
+        super(message);
+    }
 }
